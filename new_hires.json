@@ -206,5 +206,13 @@
     "start_date": "2026-11-16",
     "photo": "https://jdi-it.github.io/Guru/images/dennis-s.png",
     "intro": "Dennis brings approximately 10 years of carpentry experience, primarily in framing and sheetrock installation, along with 4 years of electrical experience. His background also includes conduit installation, giving him a versatile skill set that will be a valuable addition to our production team."
+  },
+    {
+    "name": "Richard Ocampo",
+    "role": "Commercial Door Installer",
+    "department": "Enklave",
+    "start_date": "2026-11-30",
+    "photo": "https://jdi-it.github.io/Guru/images/richard-o.png",
+    "intro": "Richard is an experienced carpenter and installer with a background in commercial, residential, and industrial construction. Skilled in door and hardware installation, metal and wood framing, drywall installation, fabrication, and building maintenance. Experienced in crew supervision, construction project coordination, blueprint interpretation, and workplace safety practices."
   }
 ]
