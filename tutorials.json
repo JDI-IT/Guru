@@ -1,70 +1,102 @@
 [
   {
-    "title": "Monday.com Communication Best Practices",
-    "loom": "https://www.loom.com/embed/dd8622a4b3294ad08bde48fc7798be58"
+    "name": "Guru",
+    "folder": "https://app.getguru.com/folders/izanLy8T/Guru-Tutorials",
+    "videos": [
+      {
+        "title": "04 JDI Resource Center – Guru",
+        "loom": "https://www.loom.com/embed/73d36d79b019434c83cc3786d04bb5b6"
+      },
+      {
+        "title": "08 Search – Guru",
+        "loom": "https://www.loom.com/embed/b89ed36229a5483781c91d49a03f760b"
+      },
+      {
+        "title": "11 Card Verification – Guru",
+        "loom": "https://www.loom.com/embed/1733aad48aa14cdbb4747eac487276ef"
+      }
+    ]
   },
   {
-    "title": "How to Use the Monday.com My Work Section for Task Management",
-    "loom": "https://www.loom.com/embed/3cbff99f84534aff86442f418c48a312"
+    "name": "Monday.com",
+    "folder": "https://app.getguru.com/folders/ixaRqkdT/Mondaycom-Tutorials",
+    "videos": [
+      {
+        "title": "01 Due Dates & Statuses - Monday.com",
+        "loom": "https://www.loom.com/embed/62d5753e71124ae489d848edde866b9a"
+      },
+      {
+        "title": "02 Communication Best Practices - Monday.com",
+        "loom": "https://www.loom.com/embed/dd8622a4b3294ad08bde48fc7798be58"
+      },
+      {
+        "title": "05 Notifications - Monday.com",
+        "loom": "https://www.loom.com/embed/4ea4f00fdedd4675a6ce1c5aff7f224b"
+      }
+    ]
   },
   {
-    "title": "Mastering Guru's Powerful Search Functionality 🔍",
-    "loom": "https://www.loom.com/embed/b89ed36229a5483781c91d49a03f760b"
+    "name": "Slack",
+    "folder": "https://app.getguru.com/folders/cxanqL7i/Slack-Tutorials",
+    "videos": [
+      {
+        "title": "01 Threads & Communication Best Practices - Slack",
+        "loom": "https://www.loom.com/embed/88333e9ad3c941a8b2763089d2207083"
+      },
+      {
+        "title": "03 Sidebar Organization & Filters - Slack",
+        "loom": "https://www.loom.com/embed/97e7a377f4af48c48ca0ed13981740a1"
+      },
+      {
+        "title": "05 Reminders & To-Do's - Slack",
+        "loom": "https://www.loom.com/embed/85f239dad28246bbb83b966fae42c48f"
+      }
+    ]
   },
   {
-    "title": "Exploring Guru's Functions for Enhanced Information Access",
-    "loom": "https://www.loom.com/embed/1c03b9889fb544949dfdd9818bae07b7"
+    "name": "Dashlane",
+    "folder": "https://app.getguru.com/folders/iMjbX47T/Dashlane-Tutorials",
+    "videos": [
+      {
+        "title": "02 Chrome Extension & Autofill - Dashlane",
+        "loom": "https://www.loom.com/embed/e9ea41b3293946089816d0fdd4838026"
+      },
+      {
+        "title": "03 Sharing & Managing Credentials - Dashlane",
+        "loom": "https://www.loom.com/embed/a1560220c0124c2895ee3864e71b7fdc"
+      }
+    ]
   },
   {
-    "title": "Creating Cards and Folders in Guru",
-    "loom": "https://www.loom.com/embed/b4dffc853d594048a4a5559f682719b9"
+    "name": "CodeTwo",
+    "folder": "https://app.getguru.com/folders/TKjaBKzc/CodeTwo-Guide",
+    "videos": [
+      {
+        "title": "01 Mac: Email Signatures - CodeTwo",
+        "loom": "https://www.loom.com/embed/fb458f22a1b84389ada6657e84c231c1"
+      },
+      {
+        "title": "02 Windows: Email Signatures - CodeTwo",
+        "loom": "https://www.loom.com/embed/9094d43d179249548cb2e451b6cece9a"
+      },
+      {
+        "title": "03 Chrome: Email Signatures - CodeTwo",
+        "loom": "https://www.loom.com/embed/29b5e64c310f49e7b4267f130b634cee"
+      }
+    ]
   },
   {
-    "title": "Understanding Verification in Guru",
-    "loom": "https://www.loom.com/embed/1733aad48aa14cdbb4747eac487276ef"
-  },
-  {
-    "title": "Threads and JDI Communication Best Practices for Slack",
-    "loom": "https://www.loom.com/embed/88333e9ad3c941a8b2763089d2207083"
-  },
-  {
-    "title": "Navigating Slack's Notification Settings and Managing Unread Messages",
-    "loom": "https://www.loom.com/embed/c0ff07859baf403e92b215c37153ddbc"
-  },
-  {
-    "title": "How to Use CodeTwo Email Signatures in Outlook for Windows",
-    "loom": "https://www.loom.com/embed/9094d43d179249548cb2e451b6cece9a"
-  },
-  {
-    "title": "How to Use CodeTwo Email Signatures in Outlook for Mac",
-    "loom": "https://www.loom.com/embed/fb458f22a1b84389ada6657e84c231c1"
-  },
-  {
-    "title": "Installing JDI Fonts on Windows",
-    "loom": "https://www.loom.com/embed/e6c04ab93a2e41efbf1f37e53904526b"
-  },
-  {
-    "title": "Installing JDI Fonts on Mac",
-    "loom": "https://www.loom.com/embed/7718c098135242738519678111da8dc4"
-  },
-  {
-    "title": "GitHub Practical Test Tutorial",
-    "loom": "https://www.loom.com/embed/f3338010676b4caaa200256eba8ce8cd"
-  },
-    {
-    "title": "JDI Guru Announcements & Updates Page",
-    "loom": "https://www.loom.com/embed/ed269a2abc7b4ca7ada65512ac86a05d"
-  },
-    {
-    "title": "JDI Guru Resource Center Overview",
-    "loom": "https://www.loom.com/embed/73d36d79b019434c83cc3786d04bb5b6"
-  },
-    {
-    "title": "How to Use the JDI Master Templates in Guru",
-    "loom": "https://www.loom.com/embed/bb65fe7785754579b46daa38a95696fb"
-  },
-    {
-    "title": "JDI Guru Pages & How to Use Card Templates",
-    "loom": "https://www.loom.com/embed/b1be622259cc41a38dc12d550239f5c3"
+    "name": "JDI Fonts",
+    "folder": "https://app.getguru.com/folders/Tpa8GXRc/Font-SetUp",
+    "videos": [
+      {
+        "title": "01 Mac: Install JDI Fonts - JDI Fonts",
+        "loom": "https://www.loom.com/embed/7718c098135242738519678111da8dc4"
+      },
+      {
+        "title": "02 Windows: Install JDI Fonts - JDI Fonts",
+        "loom": "https://www.loom.com/embed/e6c04ab93a2e41efbf1f37e53904526b"
+      }
+    ]
   }
 ]
