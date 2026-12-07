@@ -1,257 +1,424 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Tutorial Videos</title>
-
-<!-- Swiper CSS -->
-<link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JDI Tutorial Videos</title>
 
 <style>
-  :root{
-    --page-bg:#0b0c0f;
-    --card-bg:#ffffff;
-    --text:#171717;
-    --muted:#5f6368;
-    --ring:#e5e7eb;
-    --accent:#111827;
-    --radius:16px;
-    --shadow:0 10px 24px rgba(0,0,0,.20);
-    --arrow:#ffffff;
+  :root {
+    --page-bg: #0b0c0f;
+    --card-bg: #ffffff;
+    --text: #171717;
+    --muted: #5f6368;
+    --ring: #e5e7eb;
+    --accent: #111827;
+    --radius: 16px;
+    --shadow: 0 10px 24px rgba(0,0,0,.20);
   }
 
-  *{ box-sizing:border-box; }
-
-  html, body{
-    margin:0;
-    background:var(--page-bg);
-    font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
-    color:var(--text);
+  * {
+    box-sizing: border-box;
   }
 
-  .wrap{
-    max-width:100%;
-    padding:8px;
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--page-bg);
+    font-family: system-ui, -apple-system, Segoe UI,
+                 Roboto, Arial, sans-serif;
+    color: var(--text);
   }
 
-  .inner{
-    max-width:920px;
-    margin:0 auto;
+  .wrap {
+    width: 100%;
+    padding: 8px;
   }
 
-  .swiper{
-    width:100%;
-    height:460px;
-    padding:0;
-    overflow:hidden;
+  .main-block {
+    width: 100%;
+    max-width: 920px;
+    margin: 0 auto;
+    background: var(--card-bg);
+    border-radius: 20px;
+    padding: 20px;
   }
 
-  .swiper-slide{
-    height:auto;
-    display:flex;
+  .main-title {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--accent);
+    margin: 0 0 22px;
   }
 
-  .video-card{
-    width:100%;
-    background:var(--card-bg);
-    border:1px solid var(--ring);
-    border-radius:var(--radius);
-    box-shadow:var(--shadow);
-    padding:14px;
-    display:grid;
-    grid-template-columns:280px 1fr;
-    gap:16px;
-    align-items:center;
+  .category {
+    background: var(--page-bg);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 20px;
   }
 
-  .video-frame{
-    width:100%;
-    aspect-ratio:16 / 9;
-    border:0;
-    border-radius:12px;
-    background:#000;
+  .category:last-child {
+    margin-bottom: 0;
   }
 
-  .title{
-    font-size:17px;
-    font-weight:800;
-    color:var(--accent);
-    margin:0 0 6px;
+  .category-title {
+    font-size: 21px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 16px;
   }
 
-  .description{
-    font-size:14px;
-    line-height:1.55;
-    color:var(--muted);
-    margin:0;
+  .video-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
   }
 
-  .watch{
-    display:inline-flex;
-    margin-top:12px;
-    padding:9px 12px;
-    border-radius:10px;
-    background:var(--accent);
-    color:#fff;
-    text-decoration:none;
-    font-size:13px;
-    font-weight:800;
+  .video-card {
+    width: 100%;
+    background: var(--card-bg);
+    border: 1px solid var(--ring);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 14px;
+
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 16px;
+    align-items: center;
   }
 
-  .swiper-button-prev,
-  .swiper-button-next{
-    left:50%;
-    transform:translateX(-50%);
-    color:var(--arrow);
-    width:28px;
-    height:28px;
-    background:rgba(255,255,255,.12);
-    border:1px solid rgba(255,255,255,.35);
-    border-radius:999px;
+  .video-frame {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+    background: #000000;
   }
 
-  .swiper-button-prev{ top:8px; }
-  .swiper-button-next{ bottom:8px; }
-
-  .swiper-button-prev:after,
-  .swiper-button-next:after{
-    font-size:14px;
+  .video-info {
+    min-width: 0;
   }
 
-  .swiper-pagination-bullet{
-    background:#fff;
-    opacity:.35;
+  .video-title {
+    font-size: 17px;
+    font-weight: 800;
+    color: var(--accent);
+    margin: 0 0 8px;
+    line-height: 1.4;
   }
 
-  .swiper-pagination-bullet-active{
-    opacity:1;
+  .description {
+    font-size: 14px;
+    line-height: 1.55;
+    color: var(--muted);
+    margin: 0;
   }
 
-  .empty{
-    color:#fff;
-    text-align:center;
-    opacity:.85;
-    padding:24px;
+  .watch {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
   }
 
-  @media (max-width:720px){
-    .swiper{
-      height:620px;
+  .watch:hover,
+  .view-all:hover {
+    opacity: .85;
+  }
+
+  .category-footer {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 16px;
+  }
+
+  .view-all {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background: #ffffff;
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    border: 1px solid var(--ring);
+  }
+
+  .empty {
+    color: var(--muted);
+    text-align: center;
+    padding: 24px;
+  }
+
+  @media (max-width: 720px) {
+    .main-block {
+      padding: 14px;
     }
 
-    .video-card{
-      grid-template-columns:1fr;
-      align-items:start;
+    .main-title {
+      font-size: 23px;
+    }
+
+    .category {
+      padding: 12px;
+    }
+
+    .category-title {
+      font-size: 19px;
+    }
+
+    .video-card {
+      grid-template-columns: 1fr;
+      align-items: start;
+    }
+
+    .video-frame {
+      width: 100%;
+    }
+
+    .video-title {
+      font-size: 16px;
+    }
+
+    .category-footer {
+      justify-content: stretch;
+    }
+
+    .view-all {
+      width: 100%;
     }
   }
 </style>
 </head>
 
 <body>
-  <div class="wrap">
-    <div class="inner">
-      <div id="empty" class="empty" style="display:none;">No tutorial videos yet.</div>
 
-      <div class="swiper" id="swiperRoot" style="display:none;">
-        <div class="swiper-wrapper" id="slides"></div>
-        <div class="swiper-button-prev" aria-label="Previous"></div>
-        <div class="swiper-button-next" aria-label="Next"></div>
-        <div class="swiper-pagination"></div>
+<div class="wrap">
+
+  <main class="main-block">
+
+    <h1 class="main-title">
+      JDI Tutorial Videos
+    </h1>
+
+    <div id="categories">
+
+      <div class="empty">
+        Loading tutorial videos...
       </div>
-    </div>
-  </div>
 
-<!-- Swiper JS -->
-<script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    </div>
+
+  </main>
+
+</div>
 
 <script>
-  const cacheBuster = 'ts=' + Date.now();
-  const wrapper = document.getElementById('slides');
-  const empty = document.getElementById('empty');
-  const swiperRoot = document.getElementById('swiperRoot');
 
-  fetch('tutorials.json?' + cacheBuster, { cache:'no-store' })
-    .then(r => {
-      if(!r.ok) throw new Error('tutorials.json not found');
-      return r.json();
-    })
-    .then(items => {
-      if(!items || !items.length){
-        empty.style.display = 'block';
-        return;
-      }
+  const categoriesRoot =
+    document.getElementById("categories");
 
-      items.forEach(video => {
-        const title = escapeHtml(video.title || 'Tutorial Video');
-        const description = escapeHtml(video.description || '');
-        const loom = video.loom || '#';
-        const watchLink = loom.replace('/embed/', '/share/');
+  const cacheBuster = "ts=" + Date.now();
 
-        const slide = document.createElement('div');
-        slide.className = 'swiper-slide';
+  fetch("tutorials.json?" + cacheBuster, {
+    cache: "no-store"
+  })
 
-        slide.innerHTML = `
-          <article class="video-card">
-            <iframe
-              class="video-frame"
-              src="${loom}"
-              allowfullscreen
-              webkitallowfullscreen
-              mozallowfullscreen>
-            </iframe>
+  .then(response => {
 
-            <div>
-              <h3 class="title">${title}</h3>
-              <p class="description">${description}</p>
-              <a class="watch" href="${watchLink}" target="_blank" rel="noopener">
-                Watch in Loom →
-              </a>
-            </div>
-          </article>
+    if (!response.ok) {
+      throw new Error("tutorials.json not found");
+    }
+
+    return response.json();
+
+  })
+
+  .then(categories => {
+
+    categoriesRoot.innerHTML = "";
+
+    if (!Array.isArray(categories) ||
+        categories.length === 0) {
+
+      categoriesRoot.innerHTML =
+        '<div class="empty">No tutorial videos yet.</div>';
+
+      return;
+    }
+
+    categories.forEach(category => {
+
+      const categoryName =
+        escapeHtml(category.name || "Tutorials");
+
+      const folderLink =
+        safeUrl(category.folder);
+
+      const section =
+        document.createElement("section");
+
+      section.className = "category";
+
+      const heading =
+        document.createElement("h2");
+
+      heading.className = "category-title";
+      heading.textContent =
+        category.name || "Tutorials";
+
+      section.appendChild(heading);
+
+      const videoList =
+        document.createElement("div");
+
+      videoList.className = "video-list";
+
+      const videos =
+        Array.isArray(category.videos)
+          ? category.videos
+          : [];
+
+      videos.forEach(video => {
+
+        const title =
+          escapeHtml(video.title || "Tutorial Video");
+
+        const description =
+          escapeHtml(video.description || "");
+
+        const loom =
+          safeUrl(video.loom);
+
+        const watchLink =
+          loom.replace("/embed/", "/share/");
+
+        const card =
+          document.createElement("article");
+
+        card.className = "video-card";
+
+        card.innerHTML = `
+          <iframe
+            class="video-frame"
+            src="${loom}"
+            title="${title}"
+            loading="lazy"
+            allow="fullscreen; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+
+          <div class="video-info">
+
+            <h3 class="video-title">
+              ${title}
+            </h3>
+
+            ${description
+              ? `<p class="description">
+                   ${description}
+                 </p>`
+              : ""}
+
+            <a
+              class="watch"
+              href="${watchLink}"
+              target="_blank"
+              rel="noopener noreferrer">
+              Watch in Loom →
+            </a>
+
+          </div>
         `;
 
-        wrapper.appendChild(slide);
+        videoList.appendChild(card);
+
       });
 
-      swiperRoot.style.display = 'block';
+      section.appendChild(videoList);
 
-      new Swiper('.swiper', {
-        direction:'vertical',
-        slidesPerView:2,
-        spaceBetween:14,
-        loop:items.length > 2,
-        speed:600,
-        autoplay:{
-          delay:4000,
-          disableOnInteraction:false,
-          pauseOnMouseEnter:true
-        },
-        mousewheel:{ forceToAxis:true },
-        pagination:{
-          el:'.swiper-pagination',
-          clickable:true
-        },
-        navigation:{
-          nextEl:'.swiper-button-next',
-          prevEl:'.swiper-button-prev'
-        }
-      });
-    })
-    .catch(err => {
-      console.error(err);
-      empty.style.display = 'block';
-      empty.textContent = '⚠️ Could not load tutorials.json';
+      if (folderLink !== "#") {
+
+        const footer =
+          document.createElement("div");
+
+        footer.className = "category-footer";
+
+        footer.innerHTML = `
+          <a
+            class="view-all"
+            href="${folderLink}"
+            target="_blank"
+            rel="noopener noreferrer">
+            View All Video Tutorials →
+          </a>
+        `;
+
+        section.appendChild(footer);
+
+      }
+
+      categoriesRoot.appendChild(section);
+
     });
 
-  function escapeHtml(str){
-    return String(str || '')
-      .replaceAll('&','&amp;')
-      .replaceAll('<','&lt;')
-      .replaceAll('>','&gt;')
-      .replaceAll('"','&quot;')
-      .replaceAll("'",'&#39;');
+  })
+
+  .catch(error => {
+
+    console.error(error);
+
+    categoriesRoot.innerHTML =
+      '<div class="empty">' +
+      'Could not load tutorial videos.' +
+      '</div>';
+
+  });
+
+
+  function escapeHtml(value) {
+
+    return String(value || "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#39;");
+
   }
+
+
+  function safeUrl(value) {
+
+    try {
+
+      const url = new URL(value);
+
+      if (url.protocol === "https:" ||
+          url.protocol === "http:") {
+
+        return escapeHtml(url.href);
+
+      }
+
+    } catch (error) {}
+
+    return "#";
+
+  }
+
 </script>
+
 </body>
 </html>
