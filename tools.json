@@ -1,6 +1,6 @@
 
 {
-  "itRequestForm": "",
+  "itRequestForm": "https://forms.monday.com/forms/53c85580c76a5f50fb39f7e49aebfeba?r=use1",
   "categories": [
     {
       "name": "Communication & Collaboration",
@@ -9,19 +9,19 @@
         {
           "name": "Slack",
           "description": "Daily chat and quick team updates.",
-          "logo": "logos/slack.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/slack.png",
           "url": "https://grid-jdi-us.enterprise.slack.com"
         },
         {
           "name": "Signal",
           "description": "Backup channel for urgent messages.",
-          "logo": "logos/signal.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/signal.png",
           "url": "https://signal.org"
         },
         {
           "name": "Outlook",
           "description": "Company email and calendar scheduling.",
-          "logo": "logos/outlook.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/outlook.png",
           "paddedLogo": true,
           "url": "https://outlook.office.com"
         }
@@ -34,26 +34,26 @@
         {
           "name": "Monday.com",
           "description": "Track tasks and projects in one place.",
-          "logo": "logos/monday.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/monday.png",
           "url": "https://jdi-integrations-company.monday.com"
         },
         {
           "name": "SharePoint",
           "description": "Team sites and shared file storage.",
-          "logo": "logos/sharepoint.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/sharepoint.png",
           "url": "https://jdiadmin.sharepoint.com"
         },
         {
           "name": "Adobe Acrobat Pro",
           "description": "Create, edit, and sign PDFs.",
-          "logo": "logos/adobe.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/adobe.png",
           "paddedLogo": true,
           "url": "https://acrobat.adobe.com"
         },
         {
           "name": "DocuSign",
           "description": "Send, sign, and track agreements.",
-          "logo": "logos/docusign.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/docusign.png",
           "url": "https://app.docusign.com"
         }
       ]
@@ -65,20 +65,20 @@
         {
           "name": "Deel",
           "description": "HR, payroll, contractor management, and employee development.",
-          "logo": "logos/deel.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/deel.png",
           "paddedLogo": true,
           "url": "https://app.deel.com"
         },
         {
           "name": "Dojo",
           "description": "Access training courses and learning resources.",
-          "logo": "logos/dojo.png",
-          "url": ""
+          "logo": "https://jdi-it.github.io/Guru/logos/dojo.png",
+          "url": "https://dojo.jdi-integrations.com/login/index.php?loginredirect=1"
         },
         {
           "name": "Organimi",
           "description": "View and manage organizational charts.",
-          "logo": "logos/organimi.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/organimi.png",
           "url": "https://app.organimi.com"
         }
       ]
@@ -90,13 +90,13 @@
         {
           "name": "Dashlane",
           "description": "Secure team password storage and sharing.",
-          "logo": "logos/dashlane.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/dashlane.png",
           "url": "https://app.dashlane.com"
         },
         {
           "name": "CodeTwo",
           "description": "Manage standardized company email signatures.",
-          "logo": "logos/codetwo.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/codetwo.png",
           "url": "https://www.codetwo.com"
         }
       ]
@@ -108,13 +108,13 @@
         {
           "name": "ChatGPT",
           "description": "AI assistant for drafting, summarizing, and productivity.",
-          "logo": "logos/chatgpt.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/chatgpt.png",
           "url": "https://chatgpt.com"
         },
         {
           "name": "Otter.ai",
           "description": "AI meeting notes and transcripts, subject to company approval.",
-          "logo": "logos/otter.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/otter.png",
           "url": "https://otter.ai"
         }
       ]
@@ -126,19 +126,19 @@
         {
           "name": "Canva",
           "description": "Design graphics, slides, and banners.",
-          "logo": "logos/canva.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/canva.png",
           "url": "https://www.canva.com"
         },
         {
           "name": "GitHub",
           "description": "Code hosting, version control, and collaboration.",
-          "logo": "logos/github.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/github.png",
           "url": "https://github.com"
         },
         {
           "name": "WordPress",
           "description": "Website content management and publishing.",
-          "logo": "logos/wordpress.png",
+          "logo": "https://jdi-it.github.io/Guru/logos/wordpress.png",
           "url": "https://wordpress.com"
         }
       ]
