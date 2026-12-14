@@ -1,0 +1,147 @@
+
+{
+  "itRequestForm": "",
+  "categories": [
+    {
+      "name": "Communication & Collaboration",
+      "icon": "💬",
+      "tools": [
+        {
+          "name": "Slack",
+          "description": "Daily chat and quick team updates.",
+          "url": "https://slack.com/",
+          "logo": "assets/tools/slack.png"
+        },
+        {
+          "name": "Signal",
+          "description": "Backup channel for urgent messages.",
+          "url": "https://signal.org/",
+          "logo": "assets/tools/signal.png"
+        },
+        {
+          "name": "Outlook",
+          "description": "Company email and calendar scheduling.",
+          "url": "https://outlook.office.com/",
+          "logo": "assets/tools/outlook.png",
+          "paddedLogo": true
+        }
+      ]
+    },
+    {
+      "name": "Project & Document Management",
+      "icon": "📁",
+      "tools": [
+        {
+          "name": "Monday.com",
+          "description": "Track tasks and projects in one place.",
+          "url": "https://jdi-integrations-company.monday.com/",
+          "logo": "assets/tools/monday.png"
+        },
+        {
+          "name": "SharePoint",
+          "description": "Team sites and shared file storage.",
+          "url": "https://jdiadmin.sharepoint.com/",
+          "logo": "assets/tools/sharepoint.png"
+        },
+        {
+          "name": "Adobe Acrobat Pro",
+          "description": "Create, edit, and sign PDFs.",
+          "url": "https://acrobat.adobe.com/",
+          "logo": "assets/tools/adobe.png",
+          "paddedLogo": true
+        },
+        {
+          "name": "DocuSign",
+          "description": "Send, sign, and track agreements.",
+          "url": "https://account.docusign.com/",
+          "logo": "assets/tools/docusign.png"
+        }
+      ]
+    },
+    {
+      "name": "HR & Learning Management",
+      "icon": "👥",
+      "tools": [
+        {
+          "name": "Deel",
+          "description": "HR, payroll, contractor and people management.",
+          "url": "https://app.deel.com/",
+          "logo": "assets/tools/deel.png",
+          "paddedLogo": true
+        },
+        {
+          "name": "Dojo",
+          "description": "Training, learning, and professional development.",
+          "url": "",
+          "logo": "assets/tools/dojo.png"
+        },
+        {
+          "name": "Organimi",
+          "description": "Organizational charts and company structure.",
+          "url": "https://app.organimi.com/",
+          "logo": "assets/tools/organimi.png"
+        }
+      ]
+    },
+    {
+      "name": "Security & IT Tools",
+      "icon": "🔐",
+      "tools": [
+        {
+          "name": "Dashlane",
+          "description": "Secure team password storage and sharing.",
+          "url": "https://app.dashlane.com/",
+          "logo": "assets/tools/dashlane.png"
+        },
+        {
+          "name": "CodeTwo",
+          "description": "Company email signature management.",
+          "url": "https://www.codetwo.com/",
+          "logo": "assets/tools/codetwo.png"
+        }
+      ]
+    },
+    {
+      "name": "AI & Productivity",
+      "icon": "✨",
+      "tools": [
+        {
+          "name": "ChatGPT",
+          "description": "AI assistant for drafting, summarizing, and productivity.",
+          "url": "https://chatgpt.com/",
+          "logo": "assets/tools/chatgpt.png"
+        },
+        {
+          "name": "Otter.ai",
+          "description": "AI meeting notes and transcripts.",
+          "url": "https://otter.ai/",
+          "logo": "assets/tools/otter.png"
+        }
+      ]
+    },
+    {
+      "name": "Design & Website Management",
+      "icon": "🎨",
+      "tools": [
+        {
+          "name": "Canva",
+          "description": "Design graphics, slides, and banners.",
+          "url": "https://www.canva.com/",
+          "logo": "assets/tools/canva.png"
+        },
+        {
+          "name": "GitHub",
+          "description": "Code hosting, pull requests, and issues.",
+          "url": "https://github.com/",
+          "logo": "assets/tools/github.png"
+        },
+        {
+          "name": "WordPress",
+          "description": "Website content management.",
+          "url": "https://wordpress.com/",
+          "logo": "assets/tools/wordpress.png"
+        }
+      ]
+    }
+  ]
+}
