@@ -9,21 +9,21 @@
         {
           "name": "Slack",
           "description": "Daily chat and quick team updates.",
-          "url": "https://slack.com/",
-          "logo": "assets/tools/slack.png"
+          "logo": "logos/slack.png",
+          "url": "https://grid-jdi-us.enterprise.slack.com"
         },
         {
           "name": "Signal",
           "description": "Backup channel for urgent messages.",
-          "url": "https://signal.org/",
-          "logo": "assets/tools/signal.png"
+          "logo": "logos/signal.png",
+          "url": "https://signal.org"
         },
         {
           "name": "Outlook",
           "description": "Company email and calendar scheduling.",
-          "url": "https://outlook.office.com/",
-          "logo": "assets/tools/outlook.png",
-          "paddedLogo": true
+          "logo": "logos/outlook.png",
+          "paddedLogo": true,
+          "url": "https://outlook.office.com"
         }
       ]
     },
@@ -34,27 +34,27 @@
         {
           "name": "Monday.com",
           "description": "Track tasks and projects in one place.",
-          "url": "https://jdi-integrations-company.monday.com/",
-          "logo": "assets/tools/monday.png"
+          "logo": "logos/monday.png",
+          "url": "https://jdi-integrations-company.monday.com"
         },
         {
           "name": "SharePoint",
           "description": "Team sites and shared file storage.",
-          "url": "https://jdiadmin.sharepoint.com/",
-          "logo": "assets/tools/sharepoint.png"
+          "logo": "logos/sharepoint.png",
+          "url": "https://jdiadmin.sharepoint.com"
         },
         {
           "name": "Adobe Acrobat Pro",
           "description": "Create, edit, and sign PDFs.",
-          "url": "https://acrobat.adobe.com/",
-          "logo": "assets/tools/adobe.png",
-          "paddedLogo": true
+          "logo": "logos/adobe.png",
+          "paddedLogo": true,
+          "url": "https://acrobat.adobe.com"
         },
         {
           "name": "DocuSign",
           "description": "Send, sign, and track agreements.",
-          "url": "https://account.docusign.com/",
-          "logo": "assets/tools/docusign.png"
+          "logo": "logos/docusign.png",
+          "url": "https://app.docusign.com"
         }
       ]
     },
@@ -64,22 +64,22 @@
       "tools": [
         {
           "name": "Deel",
-          "description": "HR, payroll, contractor and people management.",
-          "url": "https://app.deel.com/",
-          "logo": "assets/tools/deel.png",
-          "paddedLogo": true
+          "description": "HR, payroll, contractor management, and employee development.",
+          "logo": "logos/deel.png",
+          "paddedLogo": true,
+          "url": "https://app.deel.com"
         },
         {
           "name": "Dojo",
-          "description": "Training, learning, and professional development.",
-          "url": "",
-          "logo": "assets/tools/dojo.png"
+          "description": "Access training courses and learning resources.",
+          "logo": "logos/dojo.png",
+          "url": ""
         },
         {
           "name": "Organimi",
-          "description": "Organizational charts and company structure.",
-          "url": "https://app.organimi.com/",
-          "logo": "assets/tools/organimi.png"
+          "description": "View and manage organizational charts.",
+          "logo": "logos/organimi.png",
+          "url": "https://app.organimi.com"
         }
       ]
     },
@@ -90,32 +90,32 @@
         {
           "name": "Dashlane",
           "description": "Secure team password storage and sharing.",
-          "url": "https://app.dashlane.com/",
-          "logo": "assets/tools/dashlane.png"
+          "logo": "logos/dashlane.png",
+          "url": "https://app.dashlane.com"
         },
         {
           "name": "CodeTwo",
-          "description": "Company email signature management.",
-          "url": "https://www.codetwo.com/",
-          "logo": "assets/tools/codetwo.png"
+          "description": "Manage standardized company email signatures.",
+          "logo": "logos/codetwo.png",
+          "url": "https://www.codetwo.com"
         }
       ]
     },
     {
       "name": "AI & Productivity",
-      "icon": "✨",
+      "icon": "🤖",
       "tools": [
         {
           "name": "ChatGPT",
           "description": "AI assistant for drafting, summarizing, and productivity.",
-          "url": "https://chatgpt.com/",
-          "logo": "assets/tools/chatgpt.png"
+          "logo": "logos/chatgpt.png",
+          "url": "https://chatgpt.com"
         },
         {
           "name": "Otter.ai",
-          "description": "AI meeting notes and transcripts.",
-          "url": "https://otter.ai/",
-          "logo": "assets/tools/otter.png"
+          "description": "AI meeting notes and transcripts, subject to company approval.",
+          "logo": "logos/otter.png",
+          "url": "https://otter.ai"
         }
       ]
     },
@@ -126,20 +126,20 @@
         {
           "name": "Canva",
           "description": "Design graphics, slides, and banners.",
-          "url": "https://www.canva.com/",
-          "logo": "assets/tools/canva.png"
+          "logo": "logos/canva.png",
+          "url": "https://www.canva.com"
         },
         {
           "name": "GitHub",
-          "description": "Code hosting, pull requests, and issues.",
-          "url": "https://github.com/",
-          "logo": "assets/tools/github.png"
+          "description": "Code hosting, version control, and collaboration.",
+          "logo": "logos/github.png",
+          "url": "https://github.com"
         },
         {
           "name": "WordPress",
-          "description": "Website content management.",
-          "url": "https://wordpress.com/",
-          "logo": "assets/tools/wordpress.png"
+          "description": "Website content management and publishing.",
+          "logo": "logos/wordpress.png",
+          "url": "https://wordpress.com"
         }
       ]
     }
