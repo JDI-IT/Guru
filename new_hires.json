@@ -173,7 +173,7 @@
     "department": "Outside Sales",
     "start_date": "2026-11-02",
     "photo": "https://jdi-it.github.io/Guru/images/hector-v.png",
-    "intro": "As an Air Force veteran, Hector brings experience from both the customer side of our business along with over five years of Sales Management and Business Development experience for well respected SCIF manufacturers in the Defense market.  His background and expertise as a SCIF SME position him to be a plug and play contributor as he grows our presence on the West Coast."
+    "intro": "As an Air Force veteran, Hector brings experience from both the customer side of our business along with over five years of Sales Management and Business Development experience for well respected SCIF manufacturers in the Defense market.  His background and expertise as a SCIF SME position him to be a plug and play contributor as he grows our presence on the West Coast."
   },
     {
     "name": "Leon Walts III",
@@ -214,5 +214,13 @@
     "start_date": "2026-11-30",
     "photo": "https://jdi-it.github.io/Guru/images/richard-o.png",
     "intro": "Richard is an experienced carpenter and installer with a background in commercial, residential, and industrial construction. Skilled in door and hardware installation, metal and wood framing, drywall installation, fabrication, and building maintenance. Experienced in crew supervision, construction project coordination, blueprint interpretation, and workplace safety practices."
+  },
+    {
+    "name": "Kadian Campbell",
+    "role": "Senior Government Contracts Paralegal",
+    "department": "Legal",
+    "start_date": "2026-12-16",
+    "photo": "https://jdi-it.github.io/Guru/images/kadian-c.svg",
+    "intro": "Based in Virginia, Kadian brings extensive experience in U.S. government contracting, commercial agreements, and contract management, including previous roles with Accenture Federal Services and King & Spalding. He will be working closely with Jason Kovan and the Legal Team, supporting contract review and negotiations, legal research, federal contracting matters, and the ongoing legal needs of JDI and its affiliates."
   }
 ]
